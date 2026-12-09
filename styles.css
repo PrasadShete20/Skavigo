@@ -299,10 +299,10 @@ ul {
 }
 
 .navbar-links a {
-  font-size: 0.875rem;
+  font-size: 0.85rem;
   font-weight: 500;
   color: var(--color-text-secondary);
-  padding: 0.5rem 0.85rem;
+  padding: 0.5rem 0.55rem;
   border-radius: var(--radius-sm);
   transition: all var(--transition);
   white-space: nowrap;
@@ -409,13 +409,24 @@ ul {
 }
 
 @keyframes pulse-notification {
-  0% { transform: translateX(50%) scale(1); }
-  50% { transform: translateX(50%) scale(1.05); }
-  100% { transform: translateX(50%) scale(1); }
+  0% {
+    transform: translateX(50%) scale(1);
+  }
+
+  50% {
+    transform: translateX(50%) scale(1.05);
+  }
+
+  100% {
+    transform: translateX(50%) scale(1);
+  }
 }
 
 @keyframes hide-notification {
-  to { opacity: 0; visibility: hidden; }
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
 }
 
 .lang-dropdown {
@@ -471,7 +482,8 @@ ul {
   width: 100%;
   text-align: left;
   font-family: inherit;
-  line-height: 1.6; /* Increased line-height to prevent clipping of Devanagari script */
+  line-height: 1.6;
+  /* Increased line-height to prevent clipping of Devanagari script */
 }
 
 .lang-option:hover {
@@ -521,36 +533,49 @@ iframe.skiptranslate {
 }
 
 /* Prevent Devanagari (Hindi/Marathi) and other scripts from being clipped */
-.translated-ltr, .translated-rtl {
+.translated-ltr,
+.translated-rtl {
   line-height: 1.85 !important;
 }
 
 /* Headings are the worst offenders — tight line-height clips शिरोरेखा */
-.translated-ltr h1, .translated-rtl h1 {
+.translated-ltr h1,
+.translated-rtl h1 {
   line-height: 1.35 !important;
   padding-top: 0.15em !important;
   overflow: visible !important;
 }
 
-.translated-ltr h2, .translated-rtl h2 {
+.translated-ltr h2,
+.translated-rtl h2 {
   line-height: 1.35 !important;
   padding-top: 0.12em !important;
   overflow: visible !important;
 }
 
-.translated-ltr h3, .translated-ltr h4,
-.translated-rtl h3, .translated-rtl h4 {
+.translated-ltr h3,
+.translated-ltr h4,
+.translated-rtl h3,
+.translated-rtl h4 {
   line-height: 1.4 !important;
   padding-top: 0.1em !important;
   overflow: visible !important;
 }
 
-.translated-ltr p, .translated-ltr a,
-.translated-ltr span, .translated-ltr li, .translated-ltr td,
-.translated-ltr label, .translated-ltr button,
-.translated-rtl p, .translated-rtl a,
-.translated-rtl span, .translated-rtl li, .translated-rtl td,
-.translated-rtl label, .translated-rtl button {
+.translated-ltr p,
+.translated-ltr a,
+.translated-ltr span,
+.translated-ltr li,
+.translated-ltr td,
+.translated-ltr label,
+.translated-ltr button,
+.translated-rtl p,
+.translated-rtl a,
+.translated-rtl span,
+.translated-rtl li,
+.translated-rtl td,
+.translated-rtl label,
+.translated-rtl button {
   overflow: visible !important;
   padding-top: 0.08em;
 }
@@ -1291,7 +1316,7 @@ iframe.skiptranslate {
 .industry-item p {
   font-size: 0.9rem;
   font-weight: 600;
-    color: var(--color-text);
+  color: var(--color-text);
 }
 
 /* ===================================================

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story — Skavigo Logistics</title>
+  <meta name="description"
+    content="More Than a Name. A Purpose That Moves the World. Discover the story behind Skavigo Logistics." />
+  <meta name="author" content="Skavigo Logistics Pvt Ltd" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://skavigo.com/our-story.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="./logo/skavigo_logo.ico" />
+
+  <!-- Google Fonts: Inter + Playfair Display for editorial feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./our-story.css" />
+</head>
+
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- ═══════════════════ PRELOADER ═══════════════════ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <img src="./logo/Skavigo_logo.gif" alt="Loading..." class="preloader-logo" />
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">
+        <img src="./logo/skavigo_withoutbg_logo.png" alt="Skavigo Logistics" />
+        <span class="logo-tagline">Bridging Distance.<br>Building Trust.</span>
+      </a>
+      <div class="navbar-links" id="navbarLinks">
+        <a href="index.html#home">About</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="index.html#specialities">Specialities</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#clients">Clients</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#industries">Industries</a>
+        <a href="tel:+918424012124" class="navbar-cta magnetic">Contact Us</a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 0.25rem;">
+        <div class="lang-selector" id="langSelector">
+          <button class="lang-toggle" id="langToggle" aria-label="Change Language">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+              <path d="M2 12h20" />
+            </svg>
+          </button>
+          <div class="lang-notification" id="langNotification">Change Language</div>
+          <div class="lang-dropdown" id="langDropdown">
+            <div class="lang-dropdown-header">Select Language</div>
+            <button class="lang-option active" data-lang="en"><span class="lang-flag">🇬🇧</span> English</button>
+            <button class="lang-option" data-lang="hi"><span class="lang-flag">🇮🇳</span> Hindi</button>
+            <button class="lang-option" data-lang="mr"><span class="lang-flag">🇮🇳</span> Marathi</button>
+            <button class="lang-option" data-lang="gu"><span class="lang-flag">🇮🇳</span> Gujarati</button>
+            <button class="lang-option" data-lang="ar"><span class="lang-flag">🇸🇦</span> Arabic</button>
+            <button class="lang-option" data-lang="fr"><span class="lang-flag">🇫🇷</span> French</button>
+            <button class="lang-option" data-lang="es"><span class="lang-flag">🇪🇸</span> Spanish</button>
+            <button class="lang-option" data-lang="de"><span class="lang-flag">🇩🇪</span> German</button>
+            <button class="lang-option" data-lang="zh-CN"><span class="lang-flag">🇨🇳</span> Chinese</button>
+          </div>
+        </div>
+        <!-- Hidden Google Translate Engine -->
+        <div id="google_translate_element"
+          style="position:absolute;opacity:0;pointer-events:none;height:0;overflow:hidden;"></div>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            style="display:none;">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ═══════════════════ CINEMATIC HERO ═══════════════════ -->
+  <section class="story-hero" id="storyHero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="story-hero-overlay"></div>
+    <div class="container story-hero-content">
+      <span class="story-eyebrow" id="storyEyebrow">Our Story</span>
+      <h1 class="story-headline" id="storyHeadline">
+        <span class="line"><span class="line-inner">More Than a Name.</span></span>
+        <span class="line"><span class="line-inner accent">A Purpose That Moves</span></span>
+        <span class="line"><span class="line-inner accent">the World.</span></span>
+      </h1>
+      <div class="story-tagline" id="storyTagline">
+        <span class="tagline-word">Bridging</span>
+        <span class="tagline-word">Distance.</span>
+        <span class="tagline-word">Building</span>
+        <span class="tagline-word">Trust.</span>
+      </div>
+      <div class="scroll-indicator" id="scrollIndicator">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ THE PURPOSE ═══════════════════ -->
+  <section class="section story-purpose" id="storyPurpose">
+    <div class="container">
+      <div class="purpose-block reveal">
+        <p class="purpose-lead">Every great brand begins with a purpose.</p>
+        <p class="purpose-body">At Skavigo, our purpose is simple yet powerful—to connect businesses, markets, and
+          people through logistics solutions built on <em>trust</em>, <em>reliability</em>, and
+          <em>excellence</em>.
+        </p>
+      </div>
+      <div class="purpose-divider reveal">
+        <span></span>
+        <p>The name Skavigo reflects this vision.</p>
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ NAME FORMATION — THE SHOWPIECE ═══════════════════ -->
+  <section class="section story-name-section" id="nameFormation">
+    <div class="container">
+
+      <!-- The animated name reveal -->
+      <div class="name-stage" id="nameStage">
+        <div class="name-formation">
+          <div class="name-syllable name-ska" id="nameSka">
+            <span class="syllable-text">Ska</span>
+            <div class="syllable-glow"></div>
+          </div>
+          <div class="name-plus" id="namePlus">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+          </div>
+          <div class="name-syllable name-vigo" id="nameVigo">
+            <span class="syllable-text">vigo</span>
+            <div class="syllable-glow"></div>
+          </div>
+        </div>
+        <div class="name-result" id="nameResult">
+          <span class="result-text">Skavigo</span>
+          <div class="result-underline"></div>
+        </div>
+      </div>
+
+      <!-- Meaning cards — appear after name formation -->
+      <div class="meaning-cards" id="meaningCards">
+        <div class="meaning-card meaning-ska reveal">
+          <div class="meaning-card-accent"></div>
+          <div class="meaning-card-inner">
+            <div class="meaning-header">
+              <span class="meaning-letter">Ska</span>
+              <div class="meaning-tags">
+                <span class="meaning-tag">Agility</span>
+                <span class="meaning-tag">Innovation</span>
+                <span class="meaning-tag">Confidence</span>
+              </div>
+            </div>
+            <p class="meaning-body">"Ska" gives our brand a distinctive and modern identity. It represents agility,
+              innovation, and the confidence to navigate an ever-evolving global supply chain.</p>
+            <div class="meaning-visual">
+              <svg viewBox="0 0 120 120" class="meaning-icon">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="1" opacity="0.2" />
+                <path d="M35 80 L60 35 L85 80" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" />
+                <circle cx="60" cy="35" r="4" fill="currentColor" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="meaning-card meaning-vigo reveal">
+          <div class="meaning-card-accent"></div>
+          <div class="meaning-card-inner">
+            <div class="meaning-header">
+              <span class="meaning-letter">Vigo</span>
+              <div class="meaning-tags">
+                <span class="meaning-tag">Strength</span>
+                <span class="meaning-tag">Energy</span>
+                <span class="meaning-tag">Resilience</span>
+              </div>
+            </div>
+            <p class="meaning-body">Inspired by the word "vigor," symbolizing strength, energy, resilience, and the
+              relentless momentum that drives every successful shipment.</p>
+            <div class="meaning-visual">
+              <svg viewBox="0 0 120 120" class="meaning-icon">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="1" opacity="0.2" />
+                <path d="M30 60 Q60 20 90 60 Q60 100 30 60" fill="none" stroke="currentColor" stroke-width="2" />
+                <circle cx="60" cy="60" r="6" fill="currentColor" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Combined meaning -->
+      <div class="name-synthesis reveal">
+        <blockquote>
+          <p>Together, <strong>Skavigo</strong> represents a company that moves with purpose, adapts with agility, and
+            delivers with unwavering commitment.</p>
+          <p class="synthesis-accent">It is more than a name—it is a <em>promise</em> to keep businesses moving, no
+            matter the distance or complexity.</p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ BEHIND EVERY SHIPMENT ═══════════════════ -->
+  <section class="section story-impact" id="storyImpact">
+    <div class="container">
+      <div class="impact-layout">
+        <div class="impact-imagery reveal">
+          <div class="impact-img-stack">
+            <div class="img-card img-card-1">
+              <img src="./images/card3Ship.jpg" alt="Ocean freight" loading="lazy" />
+            </div>
+            <div class="img-card img-card-2">
+              <img src="./images/card2Airplane.jpg" alt="Air freight" loading="lazy" />
+            </div>
+            <div class="img-card img-card-3">
+              <img src="./images/card1Truck.jpg" alt="Land transport" loading="lazy" />
+            </div>
+          </div>
+        </div>
+        <div class="impact-narrative">
+          <h2 class="impact-title reveal">Behind Every Shipment</h2>
+          <p class="reveal">Behind every container, every shipment, and every delivery lies someone's ambition—a
+            business expanding into new markets, a manufacturer fulfilling a promise, or a customer waiting for
+            essential goods.</p>
+          <p class="reveal">We understand that logistics is never just about moving cargo; it is about creating
+            connections that enable growth, strengthen partnerships, and inspire confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EXPERTISE ═══════════════════ -->
+  <section class="section alt-bg story-expertise">
+    <div class="container">
+      <div class="expertise-content reveal">
+        <p>With expertise across <strong>air freight</strong>, <strong>ocean freight</strong>, <strong>customs
+            clearance</strong>, <strong>transportation</strong>, <strong>warehousing</strong>, and
+          <strong>end-to-end supply chain solutions</strong>, Skavigo serves as a trusted logistics partner for
+          businesses across industries.
+        </p>
+        <p>We combine operational excellence with personalized service, ensuring every shipment is handled with
+          precision, transparency, and care.</p>
+        <p>As global trade continues to evolve, our commitment remains unchanged: to simplify logistics, exceed
+          expectations, and build relationships that stand the test of time.</p>
+      </div>
+
+      <!-- Poetic closing lines -->
+      <div class="story-closing reveal">
+        <h3 class="closing-headline">Our journey is measured not only by the distances we cover, but by the trust we
+          earn with every shipment we deliver.</h3>
+        <div class="closing-lines">
+          <p class="closing-line reveal">Because every destination begins with a <strong>connection</strong>.</p>
+          <p class="closing-line reveal">Every shipment strengthens a <strong>partnership</strong>.</p>
+          <p class="closing-line reveal">Every promise deserves to be <strong>fulfilled</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ OUR PROMISE — GRAND FINALE ═══════════════════ -->
+  <section class="story-promise" id="storyPromise">
+    <canvas id="promiseCanvas"></canvas>
+    <div class="container">
+      <div class="promise-inner reveal">
+        <span class="promise-label">Our Promise</span>
+        <p class="promise-text">At Skavigo, we don't simply transport goods—we connect opportunities, empower
+          businesses, and build lasting partnerships. Every shipment entrusted to us reflects our commitment to
+          reliability, transparency, and excellence.</p>
+        <p class="promise-text">At the heart of Skavigo lies a promise expressed in four powerful words:</p>
+        <div class="promise-reveal" id="promiseReveal">
+          <h2>
+            <span class="pr-word" style="--i:0">Bridging</span>
+            <span class="pr-word" style="--i:1">Distance.</span>
+            <span class="pr-word" style="--i:2">Building</span>
+            <span class="pr-word" style="--i:3">Trust.</span>
+          </h2>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Email</h4>
+          <a href="mailto:info@skavigo.com">info@skavigo.com</a>
+          <a href="mailto:prasad.shete@skavigo.com">prasad.shete@skavigo.com</a>
+          <a href="mailto:import@skavigo.com">import@skavigo.com</a>
+        </div>
+        <div class="footer-col">
+          <h4>Sales Director</h4>
+          <a href="mailto:sales@skavigo.com">sales@skavigo.com</a>
+          <p>+91 84240 12125</p>
+        </div>
+        <div class="footer-col">
+          <h4>Address</h4>
+          <p>Office No. F-01 A-39, 1st Floor, Upper Level, Haware Centurion, Plot NO 88 to 91, Sector-19A, Near Seawoods
+            Railway Station, Nerul (East), Navi Mumbai 400706, Maharashtra, India</p>
+        </div>
+        <div class="footer-col">
+          <h4>Phone</h4>
+          <p>+91 84240 12124</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> Skavigo Logistics Private Limited. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/918424012124" class="whatsapp-float popup-anim" target="_blank" rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+    </svg>
+  </a>
+
+  <!-- Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,mr,gu,ar,fr,es,de,zh-CN',
+        layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript"
+    src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <!-- Our Story Animations Script -->
+  <script src="./our-story.js" defer></script>
+  <!-- Main Script -->
+  <script src="./script.js" defer></script>
+</body>
+
+</html>
